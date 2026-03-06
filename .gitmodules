@@ -1,0 +1,9 @@
+[submodule "hound"]
+	path = hound
+	url = https://github.com/scabench-org/hound.git
+[submodule "sage"]
+	path = sage
+	url = https://github.com/l33tdawg/sage.git
+[submodule "observer-patch-holography"]
+	path = observer-patch-holography
+	url = https://github.com/muellerberndt/observer-patch-holography.git
