@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paradisiaque"
+version = "0.1.0"
+description = "Security agent for deep smart-contract reasoning, memory curation, and anti-extraction analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Paradisiaque" }]
+dependencies = []
+
+[project.scripts]
+paradisiaque = "paradisiaque.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["paradisiaque*"]

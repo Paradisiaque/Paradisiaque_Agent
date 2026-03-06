@@ -1,0 +1,6 @@
+[runtime]
+# Default: ./ .paradisiaque
+# data_dir = "/absolute/path/to/paradisiaque-data"
+
+# Threshold for crucial-memory selection (0.0 - 1.0)
+min_crucial_confidence = 0.6
